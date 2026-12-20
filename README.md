@@ -48,7 +48,8 @@ const amon = {
 console.log("Thanks for visiting my profile! 🚀");
 ```
 
-* 🔭 I'm currently working on WhatsApp Bots using Baileys (`AMON-XMD`)
+* 🔭 I'm currently working on WhatsApp Bots using AMON-BAILEYS (`AMON-XMD`)
+* 🧩 I maintain **AMON-BAILEYS**, my own Baileys library for AMON-XMD
 * 🌱 I'm currently learning Advanced Node.js & APIs
 * 👯 I'm looking to collaborate on Bot Development Projects
 * 💬 Ask me about WhatsApp Bots, Node.js, Automation
@@ -70,6 +71,7 @@ console.log("Thanks for visiting my profile! 🚀");
   <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,html,css" alt="Languages" />
 
   <p><b>🤖 WhatsApp Bot Development</b></p>
+  <a href="https://github.com/amondev254/amon-baileys"><img src="https://img.shields.io/badge/AMON--BAILEYS-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="AMON-BAILEYS" /></a>
   <img src="https://img.shields.io/badge/Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys" />
   <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp API" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -127,6 +129,9 @@ console.log("Thanks for visiting my profile! 🚀");
   <a href="https://github.com/amondev254/AMON-XMD">
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=amondev254&repo=AMON-XMD&theme=radical&hide_border=true&bg_color=0D1117&title_color=25D366&icon_color=25D366" alt="AMON-XMD Repo Card" />
   </a>
+  <a href="https://github.com/amondev254/amon-baileys">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=amondev254&repo=amon-baileys&theme=radical&hide_border=true&bg_color=0D1117&title_color=25D366&icon_color=25D366" alt="AMON-BAILEYS Repo Card" />
+  </a>
   <a href="https://access-key-tge1.onrender.com">
     <img align="center" src="https://img.shields.io/badge/PAIRING%20SITE-SESSION%20GENERATOR-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="AMON-XMD Pair Site" />
   </a>
@@ -134,9 +139,13 @@ console.log("Thanks for visiting my profile! 🚀");
 
 <br/>
 
-* **🤖 AMON-XMD Bot** — Next-gen multi-device WhatsApp bot built with Node.js & Baileys for group management, automation, media downloads, and panel/VPS/Termux deployment.
-  * 🛠️ **Tech:** Node.js, Baileys, JavaScript
+* **🤖 AMON-XMD Bot** — Next-gen multi-device WhatsApp bot built with Node.js & AMON-BAILEYS for group management, automation, media downloads, and panel/VPS/Termux deployment.
+  * 🛠️ **Tech:** Node.js, AMON-BAILEYS, JavaScript
   * 🔗 **[View Repository](https://github.com/amondev254/AMON-XMD)** | **[Session ID Site](https://access-key-tge1.onrender.com)** | **[WhatsApp Channel](https://whatsapp.com/channel/0029VbDyZnG7NoZzRQbTHY0z)**
+
+* **🧩 AMON-BAILEYS** — WhatsApp bot library made for AMON-XMD. It adds LID mapping, view-once, group status, channels and HD media support.
+  * 🛠️ **Tech:** TypeScript, Node.js, Baileys
+  * 🔗 **[View Repository](https://github.com/amondev254/amon-baileys)**
 
 ---
 
