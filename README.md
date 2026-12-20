@@ -1,36 +1,46 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Amondev254&fontSize=60&fontColor=ffffff&animation=twinkling&desc=WhatsApp%20Bot%20Developer&descSize=18" width="100%" alt="Amondev254" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=160&text=AMON&fontSize=64&fontColor=ffffff&desc=Bot%20Developer%20%7C%20Kenya%20%F0%9F%87%B0%F0%9F%87%AA&descSize=16&animation=twinkling" width="100%" alt="Amon" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=25D366&center=true&width=500&lines=Hi%2C+I'm+Amon+%F0%9F%91%8B;WhatsApp+Bot+Developer+%F0%9F%A4%96;Node.js+%7C+TypeScript+%7C+Python" alt="Typing" />
-
-  <img src="https://komarev.com/ghpvc/?username=amondev254&label=Views&color=25D366&style=for-the-badge" alt="Views" />
-  <img src="https://img.shields.io/badge/Kenya-🇰🇪-25D366?style=for-the-badge" alt="Kenya" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=7C3AED&center=true&width=480&lines=build+%E2%9A%A1+automate+%E2%9A%A1+repeat;AMON-XMD+%7C+AMON-BAILEYS" alt="Typing" />
 </div>
 
-## About Me
+### `$ whoami`
 
 ```js
-const amon = {
-  role: "WhatsApp Bot Developer",
+amon = {
+  role:  "WhatsApp bot developer",
   stack: ["Node.js", "TypeScript", "Python"],
-  projects: ["AMON-XMD", "AMON-BAILEYS"],
-  email: "amondev254@gmail.com"
-};
+  builds: ["AMON-XMD", "AMON-BAILEYS"]
+}
 ```
 
-## Projects
+### `$ ls projects`
 
-- **AMON-XMD** — multi-device WhatsApp bot. [Repo](https://github.com/amondev254/AMON-XMD) · [Session ID](https://amon-xmd-session.pxxl.click)
-- **AMON-BAILEYS** — my Baileys library for AMON-XMD. [Repo](https://github.com/amondev254/amon-baileys)
-
-## Tech
-
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,git,github,linux,vscode" alt="Tech" />
-
-## Connect
-
-[WhatsApp](https://wa.me/254118476518) · [Channel](https://whatsapp.com/channel/0029VbDyZnG7NoZzRQbTHY0z) · [Telegram](https://t.me/Demon_lord_dev) · [Email](mailto:amondev254@gmail.com)
+| ⚡ | Project | About |
+|:--:|:--|:--|
+| 🤖 | **AMON-XMD** | Multi-device WhatsApp bot |
+| 🧩 | **AMON-BAILEYS** | My Baileys library for AMON-XMD |
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer" />
+  <a href="https://github.com/amondev254/AMON-XMD"><img src="https://img.shields.io/badge/-AMON--XMD-181717?style=flat-square&logo=github&logoColor=white" alt="AMON-XMD" /></a>
+  <a href="https://github.com/amondev254/amon-baileys"><img src="https://img.shields.io/badge/-AMON--BAILEYS-7C3AED?style=flat-square&logo=github&logoColor=white" alt="AMON-BAILEYS" /></a>
+  <a href="https://amon-xmd-session.pxxl.click"><img src="https://img.shields.io/badge/-SESSION%20ID-0EA5E9?style=flat-square&logo=linktree&logoColor=white" alt="Session ID" /></a>
+</div>
+
+### `$ stack`
+
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,git,github,linux,vscode&theme=dark" alt="Stack" />
+
+### `$ contacts`
+
+<div align="center">
+  <a href="https://wa.me/254118476518"><img src="https://img.shields.io/badge/-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://whatsapp.com/channel/0029VbDyZnG7NoZzRQbTHY0z"><img src="https://img.shields.io/badge/-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Channel" /></a>
+  <a href="https://t.me/Demon_lord_dev"><img src="https://img.shields.io/badge/-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:amondev254@gmail.com"><img src="https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/amondev254"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=6&section=footer" width="100%" alt="" />
 </div>
